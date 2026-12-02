@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PRTS UI (@yunkersek/dsh-prtsui)",
+    "description": "Renders ```dsh-ui fences with the prts-design (Arknights / terminal) visual language: square corners, cyan accent rails, hairline strokes, uppercase overline labels. Pure DOM, no external assets."
+  }
+}

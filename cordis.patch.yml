@@ -1,0 +1,6 @@
+# @yunkersek/dsh-prtsui bundle for DeepSeek Harness (dsh).
+# Same seat as @changfenhuang/dsh-genui: the node half teaches the model the
+# ```dsh-ui fence, the dshClient half renders it with the PRTS visual language.
+- insert:
+    - id: prtsui
+      name: '@yunkersek/dsh-prtsui'

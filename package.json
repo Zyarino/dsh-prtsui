@@ -1,0 +1,61 @@
+{
+  "name": "@yunkersek/dsh-prtsui",
+  "version": "0.1.2",
+  "description": "PRTS-styled inline UI for DeepSeek Harness: renders ```dsh-ui fences as square-cornered, cyan-railed cards. Pure DOM, no external assets.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./skill": "./SKILL.md"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "SKILL.md",
+    "icon.svg",
+    "locale",
+    "README.md",
+    "LICENSE",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "genui",
+    "ui",
+    "prts",
+    "arknights",
+    "inline-ui"
+  ],
+  "author": "dsh-prts authors",
+  "homepage": "https://github.com/Zyarino/dsh-prtsui#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zyarino/dsh-prtsui.git"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  },
+  "bugs": {
+    "url": "https://github.com/Zyarino/dsh-prtsui/issues"
+  }
+}

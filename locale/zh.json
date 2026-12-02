@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "PRTS 界面（@yunkersek/dsh-prtsui）",
+    "description": "用 prts-design（明日方舟 / 终端）的视觉语言渲染 ```dsh-ui 围栏：方形直角、青色强调轨、发丝描边、大写小标签。纯 DOM 实现，无外部资源。"
+  }
+}
